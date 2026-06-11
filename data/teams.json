@@ -1,0 +1,30 @@
+[
+  {
+    "id": "events",
+    "name": "Events Team",
+    "description": "Coordinates all events, logistics, and day-of setup",
+    "roles": ["volunteer", "staff"],
+    "members": []
+  },
+  {
+    "id": "media",
+    "name": "Media Team",
+    "description": "Photography, video, social content for all orgs",
+    "roles": ["crew", "contractor"],
+    "members": []
+  },
+  {
+    "id": "outreach",
+    "name": "Outreach Team",
+    "description": "Community partnerships, donor relations, sponsor engagement",
+    "roles": ["staff", "partner", "board"],
+    "members": []
+  },
+  {
+    "id": "ops",
+    "name": "Operations Team",
+    "description": "Admin, logistics, day-to-day org support",
+    "roles": ["staff", "intern", "admin"],
+    "members": []
+  }
+]
